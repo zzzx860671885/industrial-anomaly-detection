@@ -1,0 +1,6 @@
+numpy>=1.23
+torch>=2.0
+torchvision>=0.15
+Pillow>=9.0
+matplotlib>=3.5
+python-docx>=0.8.11
